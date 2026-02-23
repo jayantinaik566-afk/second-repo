@@ -1,0 +1,85 @@
+*{
+    div{
+        border:1px solid;
+    }
+}
+.main{
+    height:630px;
+    width:1363px;
+    display:flex;
+    flex-direction:column;
+    border:none;
+}
+.content{
+    flex:1;
+    display:flex;
+    flex-direction: row;
+    background-color:white;
+    border:none;
+    .left{
+        flex:3;
+        display:flex;
+        flex-direction:row;
+        color: rgb(148, 32, 51);
+        font-size:20px;
+        justify-content: center;
+        align-items: center;
+        font-weight: bold;
+        padding-top: 30px;
+        border:none;
+        .l2{
+              border:none;
+        }
+        .l3{
+            flex:2;
+            text-align: left;
+             border:none;
+        }
+    }
+    .right{
+        flex:2;
+        display:flex;
+        flex-direction:row;
+        color:rgba(221, 56, 111, 0.74);
+        justify-content: center;
+        align-items: center;
+        border:none;
+        gap:20px;
+        .t1{
+         padding-top: 30px;
+         border:none;
+        }
+        .t2{
+            padding-top: 30px;
+             border:none;
+        }
+        .t3{
+            padding-top: 30px;
+             border:none;
+        }
+        .t4{
+            padding-top: 30px;
+             border:none;
+        } 
+    }
+}
+.icon{
+    flex:4;
+    display:flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    justify-content: center;
+    border:none;
+    background-image: url("../assets//pic3.jpg");
+}
+   
+.button{
+   background-color:rgb(245, 38, 142);
+   border: none;
+   border-radius: 5px;
+   padding-top: 8px;
+   width: 100px;
+   height: 30px;
+}
+
