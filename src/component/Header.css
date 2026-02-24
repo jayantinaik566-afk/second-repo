@@ -30,17 +30,20 @@
         flex-direction:row;
         font-size: 27px;
         color: rgb(192, 22, 50);
+        gap:35px;
         .p1{
-            flex:1;
+            gap:5px;  
         }
         .p2{
-            flex:1;
+            
+           gap:5px;   
         }
         .p3{
-            flex:1;
+            
+           gap:5px;    
         }
         .p4{
-            flex:1;
+            gap:5px;  
         }
     
 }

@@ -9,7 +9,7 @@ const Book=()=> {
       <div className="content">
         <div className="left">
           <div className="l2"><img src={pic1} width="70px" height="70px" padding-bottom="40px"></img></div>
-          <div className="l3">Vedhashree Professional Beauty Parlor and Makeup Studio</div>
+          <div className="l3">Vedhashree Glam Studio</div>
           </div>
         <div className="right">
          <div className="t1">About</div>

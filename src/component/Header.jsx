@@ -16,8 +16,7 @@ const Header = () => {
             <div className="t1">
             <h3>About Us</h3></div>
             <div className="t2">
-             <p>Vedhashree Professional Beauty Parlor and
-            Makeup Studio Provides top-notch beauty
+             <p>Vedhashree Glam Studio Provides top-notch beauty
             and hair services.With expert stylists and
             personalized care,you can enjoy luxurious
             treatments and the latest trends for a
@@ -57,8 +56,7 @@ const Header = () => {
                     </div>
                      <div className="contact-item">
                     <span className="icon"><IoMailOutline /></span>
-                    <span>@Vedhashree Professional Beauty Parlor<br></br>
-            and Makeup Studio.com</span>
+                    <span>@Vedhashree Glam Studio.com</span>
                  </div>
             </div>
         </div>
